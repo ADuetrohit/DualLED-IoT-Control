@@ -1,0 +1,44 @@
+IoT LED Control Using ESP8266/ESP32
+
+This project demonstrates a simple IoT-based LED control system using the ESP8266 microcontroller. The setup allows you to control two LEDs through a web interface by accessing the ESP8266’s IP address from any device connected to the same network.
+
+Features
+
+Control two LEDs independently via a web browser.
+The ESP8266 acts as a Wi-Fi server, providing a unique IP address for control.
+Easy to extend for multiple devices or more complex LED patterns.
+Schematic diagram updated to show the replacement of ESP8266 with ESP32, providing more processing power and additional features.
+
+
+Hardware Required
+
+ESP8266 (or ESP32 for updated schematic)
+2 LEDs
+2 Resistors (220Ω recommended)
+Breadboard and jumper wires
+USB cable for programming
+Software
+Arduino IDE
+ESP8266/ESP32 Board Manager installed
+
+How It Works
+The ESP8266/ESP32 connects to your Wi-Fi network.
+It starts a web server and provides an IP address.
+By navigating to this IP address in a browser, you can turn each LED ON or OFF.
+You can also implement custom blinking patterns through the web interface.
+
+Schematic Diagram
+
+Original schematic uses ESP8266.
+Updated schematic shows ESP32 replacement for improved capabilities.
+Usage
+Upload the provided Arduino code to the ESP8266/ESP32.
+Open the serial monitor to find the IP address assigned by the Wi-Fi.
+Enter the IP in your browser to access the LED control panel.
+Control the LEDs with a simple click interface.
+
+Future Improvements
+
+Add PWM support for LED brightness control.
+Integrate multiple devices on the same network.
+Add mobile-friendly UI for easier control.
